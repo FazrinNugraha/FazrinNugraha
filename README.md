@@ -19,8 +19,3 @@ models. Experienced with TypeScript, Node.js, and Python, seeking opportunities 
 
 ---
 
-## Tech Stack
-
-<p align="left">
-<img src="https://skillicons.dev/icons?i=python,react,nextjs,typescript,astro,express,nodejs,tensorflow,tailwind,mongodb,mysql,postgresql,postman,vite&perrow=7" />
-</p>
