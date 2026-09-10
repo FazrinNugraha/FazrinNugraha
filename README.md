@@ -14,11 +14,8 @@
 
 ### About Me
 
-Undergraduate student specializing in Software Engineering with experience in Full Stack Development and growing expertise in Artificial Intelligence and Generative AI. I build web applications with a focus on both frontend user experience and backend functionality while continuously expanding my skills in AI technologies, machine learning, and real-world AI implementation.
-
-Currently, I am transitioning toward an AI Engineer career path, exploring areas such as Generative AI, deep learning, neural networks, and AI-powered applications. I actively develop projects, learn emerging technologies, and enjoy collaborating with others to create innovative and impactful digital solutions.
-
-Interested in opportunities related to AI Engineering, Software Development, and connecting with the technology community.
+Final-year Informatics student with hands-on experience building full-stack web applications and integrating applied AI
+models. Experienced with TypeScript, Node.js, and Python, seeking opportunities as a Software Engineer or AI Engineer.
 
 ---
 
