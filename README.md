@@ -15,7 +15,7 @@
 
 ### About Me
 
-Final-year Informatics student with hands-on experience building full-stack web applications and integrating applied AI  
-models. Experienced with TypeScript, Node.js, and Python, seeking opportunities as a Software Engineer or AI Engineer.
+Final-year Informatics student with hands-on experience building full-stack web applications, 
+integrating applied AI, and shaping strategic product development.
 
 </div>
